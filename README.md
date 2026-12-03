@@ -16,7 +16,7 @@
 
 Vizion was built by our four-person team: Fran Kadić, Zizhan Ma, Ricardo Parente, and Sophia Jones. This repository is a fork of our team repo, maintained by Zizhan Ma ([@zzma2](https://github.com/zzma2)).
 
-**Sophia Jones — Co-Founder & CEO, Vizion.** I developed the software for our device, which uses joint velocity to interpret sign language. Vizion placed 3rd out of 75+ teams at the European Innovation Academy in Porto, earned a $5,000 investment offer from EIA, competed in the Turku Startup Prize finals in Finland, and has been tested with dozens of deaf volunteers.
+**Sophia Jones — Co-Founder & CEO, Vizion.** I worked with Zizhan Ma to create the software for our device, which uses joint velocity to interpret sign language. Vizion placed 3rd out of 75+ teams at the European Innovation Academy in Porto, earned a $5,000 investment offer from EIA, competed in the Turku Startup Prize finals in Finland, and has been tested with dozens of deaf volunteers.
 
 ---
 
