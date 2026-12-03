@@ -8,6 +8,16 @@
 [![React](https://img.shields.io/badge/React-Vite%20+%20TanStack-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-Strict-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 
+> **⚠️ Prototype release:** This repository is our beginner demo from early development. Because we are pursuing a patent, we can only release the introductory prototype code here. Our current system is not included.
+
+---
+
+## 👥 Team & My Role
+
+Vizion was built by our four-person team: Fran Kadić, Zizhan Ma, Ricardo Parente, and Sophia Jones. This repository is a fork of our team repo, maintained by Zizhan Ma ([@zzma2](https://github.com/zzma2)).
+
+**Sophia Jones — Co-Founder & CEO, Vizion.** I developed the software for our device, which uses joint velocity to interpret sign language. Vizion placed 3rd out of 75+ teams at the European Innovation Academy in Porto, earned a $5,000 investment offer from EIA, competed in the Turku Startup Prize finals in Finland, and has been tested with dozens of deaf volunteers.
+
 ---
 
 ## 🌟 Overview
@@ -86,7 +96,7 @@
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/zzma2/vizion-ar-smart-glasses.git
+git clone https://github.com/sophiamayejones-png/vizion-ar-smart-glasses.git
 
 # 2. Navigate to the project
 cd vizion-ar-smart-glasses
